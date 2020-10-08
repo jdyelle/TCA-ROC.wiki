@@ -4,8 +4,12 @@ I actually downloaded the GitHub app and connected to the repo that way, but may
 https://desktop.github.com/
 
 File -> Clone a Repository -> URL tab -> 
+
 URL = https://github.com/jdyelle/TCA-ROC
+
 Local Path = **[LocalPath]**
+
+
 
 
 2. Open up the **[LocalPath]** solution in your IDE of choice.
@@ -13,18 +17,30 @@ Local Path = **[LocalPath]**
 There should be 3 projects: ConsoleApp1, ODL.Common, OpenDataLoader
 
 
+
+
 3. Find the IngestBase file and comment out the first two lines in the StartLoading method. 
+
 aka 
+
 `//CreateDatabaseTable();
-     //this.PreviouslyLoadedRecords = PopulatePreviouslyLoadedRecords();
-     return LoadRecordsFromFile();`
+
+//this.PreviouslyLoadedRecords = PopulatePreviouslyLoadedRecords();
+
+return LoadRecordsFromFile();`
+
+
 
 
 4. Download test data
 
-A currently implemented way to test would be to first download the teacher evaluations for a year from the NY site. 
+A currently implemented way to test would be to first download the teacher evaluations for a year from the NY site.
+ 
 https://data.nysed.gov/downloads.php
+
 https://data.nysed.gov/files/eval/15-16/NYSTATE_EVAL_2016.zip
+
+
 
 
 5. Build and debug.
