@@ -23,11 +23,11 @@ There should be 3 projects: ConsoleApp1, ODL.Common, OpenDataLoader
 
 aka 
 
-`//CreateDatabaseTable();
+`//CreateDatabaseTable();`
 
-//this.PreviouslyLoadedRecords = PopulatePreviouslyLoadedRecords();
+`//this.PreviouslyLoadedRecords = PopulatePreviouslyLoadedRecords();`
 
-return LoadRecordsFromFile();`
+`return LoadRecordsFromFile();`
 
 
 
