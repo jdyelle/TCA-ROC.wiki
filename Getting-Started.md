@@ -12,14 +12,18 @@ Local Path = **[LocalPath]**
 
 
 
-## 2. Open up the **[LocalPath]** solution in your IDE of choice.
+## 2. Load
+
+Open up the **[LocalPath]** solution in your IDE of choice.
 
 There should be 3 projects: ConsoleApp1, ODL.Common, OpenDataLoader
 
 
 
 
-## 3. Find the IngestBase file and comment out the first two lines in the StartLoading method. 
+## 3. Hide Non-Working Parts
+
+Find the IngestBase file and comment out the first two lines in the StartLoading method. 
 
 aka 
 
@@ -43,12 +47,16 @@ https://data.nysed.gov/files/eval/15-16/NYSTATE_EVAL_2016.zip
 
 
 
-## 5. Build and debug.
+## 5. Build and debug
 
 The startup project should be the OpenDataLoader, which should be a UI referred to hereafter as Jeremy's User Control Interface (JUCI), and a form should popup.
 
 In JUCI, there are a bunch of fields. Go ahead and click the browse button to select the zip file (still zipped). 
+
 From the "File Type" dropdown, select "NYS Teacher Evaluations"
+
 Fill in all of the DB connection info (check Discord or ask Jeremy or Zach for the connection details).
 
-Click "Load Selected File". The file should be processed and any breakpoints hit.
+Click "Load Selected File". 
+
+The file should be processed and any breakpoints hit.
