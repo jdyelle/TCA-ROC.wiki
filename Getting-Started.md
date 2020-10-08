@@ -1,6 +1,6 @@
 ## 1. Connect to GitHub and creating a new branch.
 
-I actually downloaded the GitHub app and connected to the repo that way, but maybe that is optional.
+I actually downloaded the GitHub app and connected to the repo that way (optional).
 https://desktop.github.com/
 
 File -> Clone a Repository -> URL tab -> 
