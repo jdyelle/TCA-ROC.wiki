@@ -14,7 +14,8 @@ There should be 3 projects: ConsoleApp1, ODL.Common, OpenDataLoader
 
 
 3. Find the IngestBase file and comment out the first two lines in the StartLoading method. 
-aka `//CreateDatabaseTable();
+aka 
+`//CreateDatabaseTable();
      //this.PreviouslyLoadedRecords = PopulatePreviouslyLoadedRecords();
      return LoadRecordsFromFile();`
 
