@@ -1,4 +1,4 @@
-1. Connect to GitHub and creating a new branch.
+## 1. Connect to GitHub and creating a new branch.
 
 I actually downloaded the GitHub app and connected to the repo that way, but maybe that is optional.
 https://desktop.github.com/
@@ -12,14 +12,14 @@ Local Path = **[LocalPath]**
 
 
 
-2. Open up the **[LocalPath]** solution in your IDE of choice.
+## 2. Open up the **[LocalPath]** solution in your IDE of choice.
 
 There should be 3 projects: ConsoleApp1, ODL.Common, OpenDataLoader
 
 
 
 
-3. Find the IngestBase file and comment out the first two lines in the StartLoading method. 
+## 3. Find the IngestBase file and comment out the first two lines in the StartLoading method. 
 
 aka 
 
@@ -32,7 +32,7 @@ aka
 
 
 
-4. Download test data
+## 4. Download test data
 
 A currently implemented way to test would be to first download the teacher evaluations for a year from the NY site.
  
@@ -43,7 +43,7 @@ https://data.nysed.gov/files/eval/15-16/NYSTATE_EVAL_2016.zip
 
 
 
-5. Build and debug.
+## 5. Build and debug.
 
 The startup project should be the OpenDataLoader, which should be a UI referred to hereafter as Jeremy's User Control Interface (JUCI), and a form should popup.
 
